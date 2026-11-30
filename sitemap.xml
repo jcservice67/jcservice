@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jcservice.fr/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jcservice.fr/pompe-a-chaleur.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://jcservice.fr/climatisation.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://jcservice.fr/avis.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://jcservice.fr/salle-de-bain.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
