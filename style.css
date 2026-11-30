@@ -561,6 +561,9 @@ hr.gold-rule {
   padding: 80px 20px;
 }
 
+.partner-block { padding-bottom: 28px; }
+.partner-block + .partner-block { padding-top: 12px; }
+
 .partner-logos {
   list-style: none;
   display: grid;
