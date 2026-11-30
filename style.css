@@ -812,6 +812,22 @@ footer .social-block {
 .prose { max-width: 720px; margin: 0 auto; }
 .prose h2 { margin-top: 28px; }
 
+.about { padding-top: 56px; }
+
+.about h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  max-width: 16em;
+  margin-bottom: 28px;
+}
+
+.about-close {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 36px 0 28px;
+}
+
 .hero .pac-lead {
   text-align: left;
   margin: 28px auto 8px;
