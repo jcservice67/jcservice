@@ -286,6 +286,20 @@ a { color: inherit; }
   background: transparent;
   border: 1px solid var(--ink);
 }
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: #fff;
+}
+.btn-whatsapp:hover { background: #1ebe57; }
+.btn-whatsapp svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+  flex-shrink: 0;
+}
 
 .hero {
   text-align: center;
@@ -772,6 +786,13 @@ footer .social-block {
 .mobile-cta a.devis {
   background: var(--gold);
   color: var(--ink);
+  font-weight: 600;
+}
+
+.page-home .mobile-cta { grid-template-columns: 1fr 1fr 1fr; }
+.page-home .mobile-cta a.whatsapp {
+  background: #25d366;
+  color: #fff;
   font-weight: 600;
 }
 
